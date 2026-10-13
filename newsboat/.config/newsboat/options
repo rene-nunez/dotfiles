@@ -12,5 +12,5 @@ cleanup-on-quit yes
 delete-played-files yes
 podlist-format "%4i [%-4p%%] %-12S %b"
 download-filename-format "%t.%e"
-download-path "~/Podboat/"
+download-path "~/podboat/"
 player "mpv"
